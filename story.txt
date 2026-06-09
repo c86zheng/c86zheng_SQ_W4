@@ -1,0 +1,75 @@
+**Title: Exploring the Cosmos: The Shattered Signal**
+
+**Start Scene**
+Your exploration vessel, the *Aster Vale*, exits warp near an uncharted star system. Two urgent signals reach your console at the same time.
+
+One comes from the **Glass Region**, a glittering nebula-world where every living organism is made of living crystal and glass. The other comes from **Kythra-9**, a planet overrun by rapidly reproducing insects, where humanoid civilizations survive by using insect-based biotechnology and engineered swarm organisms.
+
+You only have fuel to investigate one signal first.
+
+**Choice 1A:** Travel to the Glass Region.  
+**Choice 1B:** Travel to Kythra-9.
+
+---
+
+**Scene 2A: The Glass Region**
+You enter a silent field of prism-like forests and glass oceans. Transparent creatures move carefully through the landscape, their bodies ringing softly like chimes. A cracked glass envoy approaches and warns you that a strange vibration is spreading, shattering entire cities.
+
+The envoy offers two theories: the vibration may be coming from beneath the crystal sea, or from an ancient glass moon above.
+
+**Choice 2A-1:** Dive beneath the crystal sea.  
+**Choice 2A-2:** Investigate the glass moon.
+
+---
+
+**Scene 2B: Kythra-9**
+You land outside a fortified humanoid city built from chitin, resin, and living bio-machines. Beyond the walls, billions of insects surge across the plains. The city’s defenders command loyal swarm organisms, but their enemies reproduce faster every hour.
+
+The city’s leaders ask for help. You can either strengthen their insect-based biotechnology or seek the source of the insect explosion.
+
+**Choice 2B-1:** Help improve the city’s swarm defenses.  
+**Choice 2B-2:** Search for the insects’ breeding source.
+
+---
+
+**Scene 3A-1: Beneath the Crystal Sea**
+Your ship descends into a transparent ocean. At the bottom, you find a massive glass heart pulsing with unstable sound waves. It seems alive, but damaged.
+
+**Final Choice A:** Repair the glass heart.  
+**Ending 1:** The vibration becomes a healing song. The Glass Region stabilizes, and its life forms name you a keeper of resonance.
+
+**Final Choice B:** Remove the glass heart.  
+**Ending 2:** The shattering stops, but the region grows still and silent. You save the cities, but the Glass Region loses its living voice.
+
+---
+
+**Scene 3A-2: The Glass Moon**
+You land on the moon and find an abandoned observatory made of mirror-like towers. Inside, an alien machine is amplifying cosmic radiation into destructive sound.
+
+**Final Choice A:** Shut down the machine.  
+**Ending 3:** The Glass Region survives, though the ancient machine’s secrets are lost forever.
+
+**Final Choice B:** Reprogram the machine.  
+**Ending 4:** You turn the harmful vibration into a defensive shield, protecting the Glass Region from future threats.
+
+---
+
+**Scene 3B-1: Swarm Defenses**
+You work with Kythra-9’s scientists to upgrade their living weapons. The loyal swarm organisms become faster, smarter, and more coordinated, but they begin developing independent behavior.
+
+**Final Choice A:** Give the swarms full autonomy.  
+**Ending 5:** The swarms defeat the invading insects, then form a new society beside the humanoids.
+
+**Final Choice B:** Keep the swarms under strict control.  
+**Ending 6:** The city survives the attack, but the war continues. The humanoids remain trapped behind their walls.
+
+---
+
+**Scene 3B-2: The Breeding Source**
+You trace the insect surge to a deep crater filled with glowing eggs. At its center is a queen organism altered by ancient alien technology, forcing it to reproduce endlessly.
+
+**Final Choice A:** Destroy the queen organism.  
+**Ending 7:** The insect population collapses, and Kythra-9 begins to recover, though many ecosystems are permanently changed.
+
+**Final Choice B:** Disable the alien technology.  
+**Ending 8:** The queen stops reproducing uncontrollably. The insects become part of the planet’s balance again, and the humanoids gain a chance at peace.
